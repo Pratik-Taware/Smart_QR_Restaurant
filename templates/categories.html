@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<h1>Categories</h1><div class="panel my-3"><form method="post" class="d-flex gap-2"><input class="form-control" name="name" placeholder="Category name" required><button class="btn btn-dark">Add</button></form></div>{% for c in categories %}<span class="badge text-bg-light border p-2 me-2">{{ c.name }}</span>{% endfor %}{% endblock %}
